@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-01T10:52:16.617Z",
+  "browser": "msedge",
+  "results": [
+    {
+      "group": "generated",
+      "file": "xlsx-formatted-multisheet.xlsx",
+      "sizeKB": 232,
+      "status": "ready",
+      "errorCode": null,
+      "summary": "6 sheets (1 hidden)",
+      "validationMs": 2,
+      "renderMs": 764,
+      "wallMs": 926,
+      "heapMB": 5.7,
+      "heapDeltaMB": 2.7,
+      "domNodes": 656,
+      "checks": [
+        "sheet tabs: 6",
+        "visible cells in DOM: 39",
+        "switch to sheet 2: 93 ms",
+        "scroll to end: 6 ms extra, cells in DOM: 7",
+        "zoom: 110%"
+      ],
+      "leakCheck": "after close: heap 4.4 MB, nodes 545",
+      "pageErrors": [],
+      "externalRequests": [],
+      "scriptExecuted": false,
+      "verdict": "PASS"
+    }
+  ]
+}

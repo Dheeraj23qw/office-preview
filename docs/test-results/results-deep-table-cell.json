@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-01T10:52:20.046Z",
+  "browser": "msedge",
+  "results": [
+    {
+      "group": "real-world",
+      "file": "deep-table-cell.docx",
+      "sizeKB": 17,
+      "status": "error",
+      "errorCode": "RENDER_FAILED",
+      "summary": "",
+      "validationMs": 1,
+      "renderMs": null,
+      "wallMs": 1258,
+      "heapMB": 8.7,
+      "heapDeltaMB": 5.8,
+      "domNodes": 31991,
+      "checks": [],
+      "leakCheck": "",
+      "pageErrors": [],
+      "externalRequests": [],
+      "scriptExecuted": false,
+      "verdict": "PASS (graceful: error RENDER_FAILED)"
+    }
+  ]
+}

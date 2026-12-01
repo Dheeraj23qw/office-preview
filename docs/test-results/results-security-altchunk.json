@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-01T10:52:53.195Z",
+  "browser": "msedge",
+  "results": [
+    {
+      "group": "generated",
+      "file": "security-altchunk.docx",
+      "sizeKB": 35,
+      "status": "ready",
+      "errorCode": null,
+      "summary": "1 page",
+      "validationMs": 1,
+      "renderMs": 186,
+      "wallMs": 588,
+      "heapMB": 6.9,
+      "heapDeltaMB": 4,
+      "domNodes": 19555,
+      "checks": [
+        "page counter: Page 1 / 1",
+        "images: 0, tables: 0",
+        "zoom: 110%",
+        "unsafe links left: 0",
+        "iframes: 0"
+      ],
+      "leakCheck": "after close: heap 4.2 MB, nodes 205",
+      "pageErrors": [],
+      "externalRequests": [],
+      "scriptExecuted": false,
+      "verdict": "PASS"
+    }
+  ]
+}

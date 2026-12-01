@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-01T10:10:23.830Z",
+  "browser": "msedge",
+  "results": [
+    {
+      "group": "generated",
+      "file": "pptx-mixed-content.pptx",
+      "sizeKB": 79,
+      "status": "ready",
+      "errorCode": null,
+      "summary": "8 slides",
+      "validationMs": 1,
+      "renderMs": 180,
+      "wallMs": 639,
+      "heapMB": 12.1,
+      "heapDeltaMB": 9.1,
+      "domNodes": 5316,
+      "checks": [
+        "next-slide: Slide 1 / 8 -> Slide 2 / 8",
+        "End key -> Slide 8 / 8",
+        "thumbnails: 8",
+        "slide visual elements: 0"
+      ],
+      "leakCheck": "after close: heap 9.0 MB, nodes 358",
+      "pageErrors": [],
+      "externalRequests": [],
+      "scriptExecuted": false,
+      "verdict": "PASS"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-01T10:09:49.730Z",
+  "browser": "msedge",
+  "results": [
+    {
+      "group": "generated",
+      "file": "docx-formatting.docx",
+      "sizeKB": 56,
+      "status": "ready",
+      "errorCode": null,
+      "summary": "2 pages",
+      "validationMs": 2,
+      "renderMs": 232,
+      "wallMs": 633,
+      "heapMB": 5.9,
+      "heapDeltaMB": 2.9,
+      "domNodes": 20395,
+      "checks": [
+        "page counter: Page 1 / 2",
+        "images: 2, tables: 1",
+        "zoom: 110%",
+        "unsafe links left: 0",
+        "iframes: 0"
+      ],
+      "leakCheck": "after close: heap 4.4 MB, nodes 203",
+      "pageErrors": [],
+      "externalRequests": [],
+      "scriptExecuted": false,
+      "verdict": "PASS"
+    }
+  ]
+}
